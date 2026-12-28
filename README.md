@@ -36,6 +36,14 @@ Arabic OpenType features are generated from the UFO by `scripts/arabic-features`
 
 ## Changelog
 
+**27 December 2026. Version 1.110**
+- **Sheva na mudgash (U+05C8).** The Unicode 18 point for a vocal sheva
+  in texts that distinguish sheva na from sheva naḥ: the sheva's two
+  dots drawn fatter and squared, so it reads as distinct from the
+  default sheva at text sizes. Same placement, anchors and zero advance
+  as the ordinary sheva; it counts as a below vowel for the meteg /
+  below-accent side-by-side placement.
+
 **24 November 2026. Version 1.109**
 - **Lam-alef forms with a vowel on the lam.** A harakah, shadda or dagger
   alef between lam and alef (لَا لّا لٰا, فَلَّا, السَّلَام) no longer keeps the two

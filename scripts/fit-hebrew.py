@@ -362,7 +362,7 @@ def yod_triangle(font):
 # Below marks that go *beside* a below vowel instead of under it (the donor's
 # contextual lookups): meteg and the below cantillation marks.
 VOWELS = [0x05B0, 0x05B1, 0x05B2, 0x05B3, 0x05B4, 0x05B5, 0x05B6, 0x05B7,
-          0x05B8, 0x05BB, 0x05C7]
+          0x05B8, 0x05BB, 0x05C7, 0x05C8]
 VOWEL_NUDGE = 137      # the vowel's move to the right (half the narrowest pair)
 SIDE_GAP = 60          # ink gap between the vowel and the mark beside it
 SIDE_TOL = 40          # vowels whose widths differ this little share a shift

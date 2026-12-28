@@ -87,7 +87,7 @@ def placed_differently(a, b):
 
 
 def hebrew_against(paths, old_dir, show):
-    marks = [chr(c) for c in range(0x0591, 0x05C8) if is_mark(c)]
+    marks = [chr(c) for c in range(0x0591, 0x05C9) if is_mark(c)]
     bases = [chr(c) for c in range(0x05D0, 0x05EB)] + ["\u25CC"]
     bases += [chr(c) for c in range(0xFB1D, 0xFB50) if c != 0xFB1E]
     texts = [b + m for b in bases for m in marks]

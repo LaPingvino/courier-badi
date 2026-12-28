@@ -99,7 +99,7 @@ ARABIC_RANGES = [(0x0600, 0x06FF), (0x0750, 0x077F), (0x08A0, 0x08FF),
 
 
 def is_hebrew(cp):
-    return 0x0591 <= cp <= 0x05C7 or cp == 0xFB1E
+    return 0x0591 <= cp <= 0x05C8 or cp == 0xFB1E
 
 
 def is_arabic_cp(cp):
